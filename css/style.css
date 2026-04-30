@@ -260,22 +260,32 @@ img, svg { display: block; }
 /* ========================================
    ホーム画面
    ======================================== */
-.home-month-nav {
+/* 共通月ナビ（ホーム・一覧・分析で共用） */
+.month-nav {
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 16px;
   margin-bottom: 16px;
 }
-.home-month-nav h2 { font-size: 18px; font-weight: 700; }
-.home-month-nav button {
+.month-nav h2 {
+  font-size: 18px;
+  font-weight: 700;
+  min-width: 128px;
+  text-align: center;
+}
+.month-nav-btn {
   width: 36px; height: 36px;
   border-radius: 50%;
   display: flex; align-items: center; justify-content: center;
   background: var(--surface);
   box-shadow: var(--shadow-sm);
   color: var(--primary);
+  transition: background 0.12s, transform 0.1s;
+  flex-shrink: 0;
 }
+.month-nav-btn:hover { background: var(--primary-light); }
+.month-nav-btn:active { transform: scale(0.92); }
 
 .summary-grid {
   display: grid;
@@ -680,14 +690,7 @@ select.form-control {
 /* ========================================
    分析画面
    ======================================== */
-.analysis-month-nav {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 16px;
-  margin-bottom: 20px;
-}
-.analysis-month-nav h2 { font-size: 18px; font-weight: 700; }
+/* .analysis-month-nav は .month-nav に統合 */
 
 .stats-row {
   display: grid;

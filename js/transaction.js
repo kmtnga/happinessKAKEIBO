@@ -350,13 +350,13 @@ const Transaction = (() => {
     }).join('');
 
     return `
-      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;gap:8px;">
-        <button class="btn btn-outline" id="list-prev-month" style="padding:8px 14px;font-size:13px;">
-          ◀ ${_prevMonthLabel(year, month)}
+      <div class="month-nav">
+        <button class="month-nav-btn" id="list-prev-month" aria-label="前月">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M15 18l-6-6 6-6"/></svg>
         </button>
-        <span style="font-size:16px;font-weight:700;">${year}年${month}月</span>
-        <button class="btn btn-outline" id="list-next-month" style="padding:8px 14px;font-size:13px;">
-          ${_nextMonthLabel(year, month)} ▶
+        <h2>${year}年${month}月</h2>
+        <button class="month-nav-btn" id="list-next-month" aria-label="翌月">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M9 18l6-6-6-6"/></svg>
         </button>
       </div>
 

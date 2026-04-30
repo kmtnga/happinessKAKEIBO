@@ -59,12 +59,12 @@ const Analysis = (() => {
     }));
 
     return `
-      <div class="analysis-month-nav">
-        <button id="ana-prev" aria-label="前月">
+      <div class="month-nav">
+        <button class="month-nav-btn" id="ana-prev" aria-label="前月">
           <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M15 18l-6-6 6-6"/></svg>
         </button>
         <h2>${year}年${month}月</h2>
-        <button id="ana-next" aria-label="翌月">
+        <button class="month-nav-btn" id="ana-next" aria-label="翌月">
           <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M9 18l6-6-6-6"/></svg>
         </button>
       </div>

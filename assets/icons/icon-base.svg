@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- 背景 -->
+  <rect width="512" height="512" rx="96" fill="#5C6BC0"/>
+
+  <!-- 壺の胴体 -->
+  <path d="M148 278 Q142 400 256 406 Q370 400 364 278 Z" fill="#FFF8E1"/>
+  <!-- 壺の肩部 -->
+  <ellipse cx="256" cy="278" rx="108" ry="20" fill="#FFE082"/>
+  <!-- 壺の口（ネック） -->
+  <rect x="196" y="238" width="120" height="44" rx="8" fill="#FFE082"/>
+  <!-- 口のリム -->
+  <rect x="184" y="228" width="144" height="22" rx="11" fill="#FFD54F"/>
+
+  <!-- コイン投入口スリット -->
+  <rect x="234" y="222" width="44" height="10" rx="5" fill="#E65100"/>
+
+  <!-- 左ハンドル -->
+  <path d="M148 310 Q100 310 100 282 Q100 254 148 254"
+        fill="none" stroke="#FFD54F" stroke-width="20" stroke-linecap="round"/>
+  <!-- 右ハンドル -->
+  <path d="M364 254 Q412 254 412 282 Q412 310 364 310"
+        fill="none" stroke="#FFD54F" stroke-width="20" stroke-linecap="round"/>
+
+  <!-- 壺の底ライン（影） -->
+  <ellipse cx="256" cy="398" rx="92" ry="12" fill="#E6AC00" opacity="0.25"/>
+
+  <!-- コイン（空中に浮かぶ） -->
+  <!-- 左コイン -->
+  <circle cx="200" cy="188" r="38" fill="#FFD700"/>
+  <circle cx="200" cy="188" r="24" fill="none" stroke="#F9A825" stroke-width="5"/>
+  <!-- 中央コイン（大・高め） -->
+  <circle cx="256" cy="164" r="44" fill="#FFD700"/>
+  <circle cx="256" cy="164" r="28" fill="none" stroke="#F9A825" stroke-width="5"/>
+  <!-- 右コイン -->
+  <circle cx="312" cy="188" r="38" fill="#FFD700"/>
+  <circle cx="312" cy="188" r="24" fill="none" stroke="#F9A825" stroke-width="5"/>
+
+  <!-- 中央コインの¥マーク（パスのみ・テキストなし） -->
+  <!-- 縦棒 -->
+  <line x1="256" y1="148" x2="256" y2="178" stroke="#B8860B" stroke-width="8" stroke-linecap="round"/>
+  <!-- 上の横棒2本 -->
+  <line x1="240" y1="158" x2="272" y2="158" stroke="#B8860B" stroke-width="7" stroke-linecap="round"/>
+  <line x1="240" y1="167" x2="272" y2="167" stroke="#B8860B" stroke-width="7" stroke-linecap="round"/>
+  <!-- Vの字（上部） -->
+  <polyline points="240,148 256,168 272,148" fill="none" stroke="#B8860B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 左コインのシンプル飾り（横棒） -->
+  <line x1="188" y1="184" x2="212" y2="184" stroke="#B8860B" stroke-width="5" stroke-linecap="round"/>
+  <line x1="188" y1="192" x2="212" y2="192" stroke="#B8860B" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- 右コインのシンプル飾り -->
+  <line x1="300" y1="184" x2="324" y2="184" stroke="#B8860B" stroke-width="5" stroke-linecap="round"/>
+  <line x1="300" y1="192" x2="324" y2="192" stroke="#B8860B" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- キラキラ（小さな星） -->
+  <circle cx="128" cy="148" r="8" fill="#FFD700" opacity="0.8"/>
+  <circle cx="128" cy="148" r="3" fill="white" opacity="0.6"/>
+  <circle cx="384" cy="156" r="7" fill="#FFD700" opacity="0.7"/>
+  <circle cx="384" cy="156" r="2.5" fill="white" opacity="0.6"/>
+  <circle cx="164" cy="108" r="6" fill="#FFD700" opacity="0.6"/>
+  <circle cx="346" cy="114" r="6" fill="#FFD700" opacity="0.6"/>
+</svg>

@@ -235,12 +235,12 @@ const App = (() => {
     const recent = txs.slice(0, 8);
 
     return `
-      <div class="home-month-nav">
-        <button id="home-prev-month" aria-label="前月">
+      <div class="month-nav">
+        <button class="month-nav-btn" id="home-prev-month" aria-label="前月">
           <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M15 18l-6-6 6-6"/></svg>
         </button>
         <h2>${label}</h2>
-        <button id="home-next-month" aria-label="翌月">
+        <button class="month-nav-btn" id="home-next-month" aria-label="翌月">
           <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M9 18l6-6-6-6"/></svg>
         </button>
       </div>
